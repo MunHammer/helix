@@ -44,11 +44,11 @@ Note: Only certain languages have indentation definitions at the moment. Check
 `runtime/queries/<lang>/` for `indents.scm`.
 
 ## Forks/PRs merged
-- [Steel](github.com/mattwparas/helix/tree/steel-event-system/)
-- [Rounded corners](helix-editor/helix#11497)
-- [Welcome screen](helix-editor/helix#15173)
-- [Icons Support](helix-editor/helix/#12369)
-- [Breadcrumb navigation bar](helix-editor/helix/#15573)
+- [Steel](https://github.com/mattwparas/helix/tree/steel-event-system/)
+- [Rounded corners](https://github.com/helix-editor/helix#11497)
+- [Welcome screen](https://github.com/helix-editor/helix#15173)
+- [Icons support](https://github.com/helix-editor/helix/#12369)
+- [Breadcrumb navigation bar](https://github.com/helix-editor/helix/#15573)
 
 # Installation
 
