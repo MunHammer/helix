@@ -49,6 +49,7 @@ Note: Only certain languages have indentation definitions at the moment. Check
 - [Welcome screen](https://github.com/helix-editor/helix#15173)
 - [Icons support](https://github.com/helix-editor/helix/#12369)
 - [Breadcrumb navigation bar](https://github.com/helix-editor/helix/#15573)
+- [Picker titles](https://github.com/helix-editor/helix/#12520)
 
 # Installation
 
